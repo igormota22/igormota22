@@ -1,8 +1,8 @@
 # Olá! Eu sou Igor Mota De Mello 👋
 
-### Desenvolvedor Full Stack em formação
+### Desenvolvedor Full Stack
 
-Sou Técnico em Informática e estudante de desenvolvimento de software pela Academia do Programador. Tenho interesse em arquitetura de software, desenvolvimento Full Stack e engenharia de dados.
+Sou Técnico em Informática e  desenvolvedor de software. Tenho interesse em arquitetura de software, desenvolvimento Full Stack e engenharia de dados.
 
 Gosto de transformar ideias em aplicações funcionais, buscando escrever código organizado, construir soluções escaláveis e aprimorar continuamente meus conhecimentos.
 
