@@ -87,6 +87,8 @@ API REST para gerenciamento de clientes, estabelecimentos, cardápios, pedidos e
 
 ## 📫 Contato
 
+- **Email:** igormello399@gmail.com
+- **Linkedin:** https://www.linkedin.com/in/igor-mota-de-mello-20b1b6266/
 - **Portfólio:** [igormota22.github.io/portfolio](https://igormota22.github.io/portfolio/)
   
 
