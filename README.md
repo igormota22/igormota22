@@ -70,7 +70,7 @@ API REST para gerenciamento de clientes, estabelecimentos, cardápios, pedidos e
 ## 🎓 Formação
 
 - Técnico em Informática.
-- Academia do Programador — Desenvolvimento de Software (em andamento).
+- Academia do Programador — Desenvolvedor Full-Stack.
 - Bacharelado em Ciência da Computação — graduação não concluída.
 
 ---
